@@ -1,0 +1,17 @@
+{
+  "_captured_at": "2026-11-29T09:12:22.410430Z",
+  "_captured_run_id": "r_b21cb978edc246cc8b7691a6a8e5a6a2",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set ANALYSIS.ADSL has 10 observations and 9 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

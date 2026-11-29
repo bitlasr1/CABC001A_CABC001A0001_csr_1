@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-11-29T09:12:22.408922Z",
+  "_captured_run_id": "r_7aba65001aa846bdaf8ab41b7ff06b1d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set ANALYSIS.ADLB has 10 observations and 5 variables.",
+    "NOTE: The data set WORK.ADLB_QC has 10 observations and 5 variables.",
+    "NOTE: PROC COMPARE base=ANALYSIS.ADLB compare=WORK.ADLB_QC"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,34 @@
+                                                   The Jenner System               09:12 Sunday, November 29, 2026     1
+
+                                                 The COMPARE Procedure
+                                     Comparison of ANALYSIS.ADSL with WORK.ADSL_QC
+                                                     (Method=EXACT)
+
+                                                   Data Set Summary
+
+                            Dataset                 Created          Modified  NVar    NObs
+
+                            ANALYSIS.ADSL  29NOV26:09:12:09  29NOV26:09:12:09     9      10
+                            WORK.ADSL_QC   29NOV26:09:12:09  29NOV26:09:12:09     9      10
+
+
+                                                   Variables Summary
+
+                                           Number of Variables in Common: 9.
+
+
+                                                  Observation Summary
+
+                                             Observation      Base  Compare
+
+                                             First Obs           1        1
+                                             Last  Obs          10       10
+
+                       Number of Observations in Common: 10.
+                       Total Number of Observations Read from ANALYSIS.ADSL: 10.
+                       Total Number of Observations Read from WORK.ADSL_QC: 10.
+
+                       Number of Observations with Some Compared Variables Unequal: 0.
+                       Number of Observations with All Compared Variables Equal: 10.
+
+                       NOTE: No unequal values were found. All values compared are exactly equal.

@@ -1,0 +1,34 @@
+                                                   The Jenner System               09:12 Sunday, November 29, 2026     1
+
+                                                 The COMPARE Procedure
+                                     Comparison of ANALYSIS.ADLB with WORK.ADLB_QC
+                                                     (Method=EXACT)
+
+                                                   Data Set Summary
+
+                            Dataset                 Created          Modified  NVar    NObs
+
+                            ANALYSIS.ADLB  29NOV26:09:12:10  29NOV26:09:12:10     5      10
+                            WORK.ADLB_QC   29NOV26:09:12:10  29NOV26:09:12:10     5      10
+
+
+                                                   Variables Summary
+
+                                           Number of Variables in Common: 5.
+
+
+                                                  Observation Summary
+
+                                             Observation      Base  Compare
+
+                                             First Obs           1        1
+                                             Last  Obs          10       10
+
+                       Number of Observations in Common: 10.
+                       Total Number of Observations Read from ANALYSIS.ADLB: 10.
+                       Total Number of Observations Read from WORK.ADLB_QC: 10.
+
+                       Number of Observations with Some Compared Variables Unequal: 0.
+                       Number of Observations with All Compared Variables Equal: 10.
+
+                       NOTE: No unequal values were found. All values compared are exactly equal.

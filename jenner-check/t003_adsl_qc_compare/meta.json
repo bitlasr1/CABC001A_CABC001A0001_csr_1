@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_adsl_qc_compare",
+  "source_file": "adam/adsl_qc.sas",
+  "source_blob_sha": "fcac86c518fc4f82ae70730c46402a67fa5bdafa",
+  "source_commit": "fc752e24085c7173cb948462d51d4573244a74d7",
+  "notes": "Their script with the /mnt paths pointed at the working directory and ADSL/ADLB creation (their adam program) run in autoexec so the analysis library has its input."
+}

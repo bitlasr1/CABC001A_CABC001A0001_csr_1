@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_adlb_dummy",
+  "source_file": "adam/adlb.sas",
+  "source_blob_sha": "9662dc42b80eaee72fef9251f3805d16992533f4",
+  "source_commit": "fc752e24085c7173cb948462d51d4573244a74d7",
+  "notes": "Their script with the /mnt paths pointed at the working directory."
+}

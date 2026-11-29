@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_adsl_dummy",
+  "source_file": "adam/adsl.sas",
+  "source_blob_sha": "bf697ba582fb60e452efb4c6e0fb5e7cd46fe038",
+  "source_commit": "fc752e24085c7173cb948462d51d4573244a74d7",
+  "notes": "Their script with the /mnt paths pointed at the working directory."
+}
