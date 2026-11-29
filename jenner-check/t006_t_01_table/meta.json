@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_t_01_table",
+  "source_file": "saf/t_01.sas",
+  "source_blob_sha": "4498949ac889c1fec2e7a3bf7d72c0f5b6851f3f",
+  "source_commit": "fc752e24085c7173cb948462d51d4573244a74d7",
+  "notes": "Their script with the /mnt paths pointed at the working directory and ADSL/ADLB creation (their adam program) run in autoexec so the analysis library has its input."
+}

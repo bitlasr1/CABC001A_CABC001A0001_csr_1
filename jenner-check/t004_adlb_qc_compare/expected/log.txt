@@ -1,0 +1,51 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3          *Program to create a dummy data for ADLB dataset;
+4
+5          libname analysis ".";
+NOTE: Library ANALYSIS assigned path=..
+6
+7          data analysis.adlb;
+8          input USUBJID $21. paramcd $ param $ avisit $ aval;
+9
+10         datalines;
+22         ;
+23         run;
+NOTE: DATA ANALYSIS.ADLB
+
+NOTE: Processing inline DATALINES (11 lines)
+NOTE: Jenner went to a new line when the INPUT statement reached past the end of a line.
+NOTE: LOST CARD.
+RULE:     ----+----1
+21        
+USUBJID= paramcd= param= avisit= aval=. _ERROR_=1 _N_=11
+
+NOTE: The data set ANALYSIS.ADLB has 10 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+24
+25         *Program to create a dummy data for ADLB dataset;
+26
+27         libname analysis ".";
+NOTE: Library ANALYSIS assigned path=..
+28
+29         data adlb_qc;
+30         input USUBJID $21. paramcd $ param $ avisit $ aval;
+31         datalines;
+42         ;
+43         run;
+NOTE: DATA WORK.ADLB_QC
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: The data set WORK.ADLB_QC has 10 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+44
+45         proc compare base=analysis.adlb compare=adlb_qc listall;
+46         run;
+NOTE: PROC COMPARE base=ANALYSIS.ADLB compare=WORK.ADLB_QC
+

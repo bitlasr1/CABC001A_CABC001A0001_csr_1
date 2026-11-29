@@ -1,0 +1,65 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          *Program to create a dummy data for ADSL dataset;
+5
+6          libname analysis ".";
+NOTE: Library ANALYSIS assigned path=..
+7
+8          data analysis.adsl;
+9          input USUBJID $21. AGE SEX $ TRT01A $ ARM $ ARMCD $ TRTSDT date9.;
+10         format TRTSDT date9.;
+11         length SEXL $10. agecat $5.;
+12         if SEX="M" then SEXL="Male";
+13         else if SEX="F" then SEXL="Female";
+14         if age>35 then agecat=">35";
+15         else if .<age<=35 then agecat="<=35";
+16         datalines;
+27         ;
+28         run;
+NOTE: DATA ANALYSIS.ADSL
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: The data set ANALYSIS.ADSL has 10 observations and 9 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+29
+30
+31         *Program to create a listing output;
+32
+33         libname analysis ".";
+NOTE: Library ANALYSIS assigned path=..
+34
+35         data adsl;
+36         set analysis.adsl;
+37         run;
+NOTE: DATA WORK.ADSL
+
+
+NOTE: There were 10 observations read from the data set ANALYSIS.ADSL.
+NOTE: The data set WORK.ADSL has 10 observations and 9 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+38
+39         ods rtf file="./l_01.rtf";
+40         Title "Listing 01";
+41         proc report data =adsl;
+42         Column USUBJID AGE SEXL trt01a ;
+43         define USUBJID /"Subject";
+44         define age / "Age";
+45         define sexl / "Sex";
+46         define trt01a / "Treatment";
+47         run;
+NOTE: PROC REPORT data=WORK.ADSL
+
+
+NOTE: There were 10 observations read from the data set WORK.ADSL.
+NOTE: PROC REPORT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+48         ods rtf close;
+NOTE: ODS RTF: wrote report to /tmp/work/r_0853c83b6b124e4e8076ea27f5285adf/l_01.rtf.
